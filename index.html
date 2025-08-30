@@ -1,0 +1,111 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تفوح — عطور راقية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="brand-title">تفوح</div>
+          <div class="brand-sub">عطور راقية</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home" class="active">الرئيسية</a></li>
+          <!-- <li><a href="#about">عن البراند</a></li> -->
+          <li><a href="#shop">المنتجات</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button class="btn gold" id="open-cart">السلة <span class="cart-count" id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>تفوح — تجربة عطرية لا تُنسى</h1>
+          <p>مختاراتنا من أفضل العطور الرجالي والحريمي — جودة أصلية، أسعار مخفضة لفترة محدودة.</p>
+          <div class="hero-ctas">
+            <a href="#shop" class="btn gold">تسوق الآن</a>
+            <a href="#about" class="btn">اعرف المزيد</a>
+          </div>
+        </div>
+        <!-- <div class="hero-image" aria-hidden="true">
+          <img src="/assets/photo_2025-08-29_16-15-12.jpg" alt="زجاجة تفوح" />
+        </div> -->
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>عن تفوح</h2>
+      <p>تفوح هي علامة متخصصة في تقديم تشكيلة مميزة من العطور العالمية بأسعار منافسة. هدفنا أن نوفر لكم تجربة فاخرة مع خدمة سريعة وآمنة.</p>
+      <div class="features">
+        <div class="feature">
+          <h3>أصلي 100%</h3>
+          <p>منتجات أصلية مضمونة المصدر.</p>
+        </div>
+        <div class="feature">
+          <h3>شحن داخل مصر</h3>
+          <p>شحن سريع وطرق دفع مرنة.</p>
+        </div>
+        <div class="feature">
+          <h3>استبدال واسترجاع</h3>
+          <p>يسمح بالاسترجاع وفقا الشروط والاحكام</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="shop container">
+      <h2>المنتجات</h2>
+      <div id="products-grid" class="grid"></div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>تواصل معنا</h2>
+      <form id="contact-form" class="contact-form">
+        <input type="text" name="name" placeholder="اسمك" required />
+        <input type="email" name="email" placeholder="بريدك الإلكتروني" required />
+        <textarea name="message" placeholder="رسالتك" rows="4" required></textarea>
+        <button class="btn gold" type="submit">أرسل</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Cart Modal -->
+  <aside id="cart" class="cart" aria-hidden="true">
+    <div class="cart-inner">
+      <header class="cart-header">
+        <h3>سلتك</h3>
+        <button id="close-cart" class="btn">إغلاق</button>
+      </header>
+      <div id="cart-items" class="cart-items"></div>
+      <footer class="cart-footer">
+        <div class="totals">
+          <div>المجموع: <strong id="cart-total">0</strong> ج.م</div>
+        </div>
+        <div class="cart-actions">
+          <button id="clear-cart" class="btn">تفريغ السلة</button>
+          <button id="checkout" class="btn gold">الدفع</button>
+        </div>
+      </footer>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
